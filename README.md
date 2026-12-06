@@ -1,3 +1,17 @@
+<!-- Archived Notice -->
+> [!WARNING]
+> **This repository is archived and no longer maintained** (upstream Horusec is deprecated).
+>
+> Looking for a modern, actively maintained, zero-Docker alternative? Use **[Uirapia](https://github.com/fike/uirapia)** (`Apache-2.0`) — a single-binary Rust AppSec engine (`SAST`, `Secrets`, `Reachable SCA`, `IaC/MCP`, `SARIF 2.1.0`, built-in `LSP` & `MCP` servers):
+>
+> ```bash
+> cargo install uirapia
+> uirapia scan .
+> ```
+> Pre-built binaries for Linux, macOS, and Windows (`AMD64` & `ARM64`): [github.com/fike/uirapia/releases](https://github.com/fike/uirapia/releases) · Crates.io: [crates.io/crates/uirapia](https://crates.io/crates/uirapia)
+
+---
+
 <p></p>
 <p></p>
 <p align="center" margin="20 0"><a href="https://horusec.io/"><img src="https://raw.githubusercontent.com/ZupIT/horusec-devkit/main/assets/horusec_logo.png" alt="logo_header" width="65%" style="max-width:100%;"/></a></p>
